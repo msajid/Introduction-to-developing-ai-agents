@@ -1,2 +1,6 @@
 agent-framework
+openai
 python-dotenv
+pydantic
+mcp>=2.2.0,<3 # from mcp.server.mcpserver import MCPServer (and MCP client tools)
+tenacity>=8.0 # required by Agent Framework MCP tools at runtime

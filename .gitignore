@@ -18,3 +18,7 @@ venv/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Saved agent sessions (conversation history)
+session.json
+history/
